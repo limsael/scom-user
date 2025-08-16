@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./assets/img/favicon.png"
+      type="image/x-icon"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <title>UI</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body class="library">
+    <header class="header">
+      <div class="logos">
+        <a href="../index.html">
+          <img
+            src="../assets/img/logo-ct.png"
+            alt="Logo"
+            class="logo"
+            width="32"
+            height="32"
+          />
+        </a>
+        <!-- <img src="icon.png" alt="Icon" class="icon" /> -->
+
+        <!-- Search field -->
+        <form class="search-field">
+          <input
+            type="search"
+            search="true"
+            aria-label="Search what you want to play"
+            placeholder="Search what you want to play"
+            spellcheck="false"
+            tabindex="0"
+          />
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </form>
+      </div>
+
+      <div class="profile">
+        <!-- <a href="#" title="Your Library" class="library-btn">
+          <i class="fa-solid fa-house"></i>
+        </a>
+
+        <a href="#" title="What's New" class="library-btn">
+          <i class="fa-regular fa-bell"></i>
+        </a> -->
+
+        <div class="profile-menu">
+          <button id="profile-btn" class="profile-btn">
+            <span class="profile-avatar">U</span>
+          </button>
+          <div id="profile-dropdown" class="profile-dropdown">
+            <a href="./account.html">
+              Profile
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+            <a href="./library.html" class="library-btn">
+              Your Library
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+            <a href="./billing.html">
+              Upgrade to Premium
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+            <a href="./support.html">
+              Support
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+            <!-- <a href="./download.html">
+              Download
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a> -->
+
+            <a href="./settings.html"> Settings</a>
+            <hr />
+            <a href="#">Log out</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="library__main">
+      <div class="library__main-header">
+        <div class="library__main-header-title">
+          <h1 class="library__main-header--title">Your Library</h1>
+          <button class="library__main-header--btn">
+            <span>
+              <i class="fa fa-plus"></i>
+            </span>
+            <span> Create </span>
+          </button>
+        </div>
+
+        <form action="" class="library__main-header-search">
+          <div class="">
+            <input
+              type="search"
+              name="library-search"
+              id="library-search"
+              placeholder="Search Your Library"
+            />
+            <i class="fa fa-search"></i>
+          </div>
+        </form>
+      </div>
+      <div class="library__main-body">
+        <div class="library__main-body--lists">
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-media.webp" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-song.png" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-media.webp" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-song.png" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-media.webp" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-song.png" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-media.webp" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-song.png" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-media.webp" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-song.png" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name playist name Playuidf</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-media.webp" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-song.png" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-media.webp" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+          <div class="library__main-body--list">
+            <img src="../assets/img/logo-song.png" alt="logo playlist" />
+
+            <div class="library__main-body--list-info">
+              <h3>Playlist name</h3>
+              <p>Playlist · <span>username</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="../js/index.js"></script>
+  </body>
+</html>

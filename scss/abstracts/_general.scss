@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Merriweather:opsz,wdth,wght@18..144,87..112,300..900&display=swap");
+
+// ======== Variables =========
+
+$header-height: calc(48px + 1.75rem);
+$sidebar-width: 12.5rem;
+$footer-height: calc(48px + 1.75rem);
+$sidebar-height: calc(100svh - ($header-height + $footer-height));
+
+$lexend-font: "Lexend Deca", sans-serif;
+$merriweather-font: "Merriweather", serif;
+
+:root {
+  --header-btn-bg: hsl(0, 0%, 88%);
+  --space-cadet: hsla(254, 31%, 27%, 1);
+  --caribbean-current: hsla(180, 89%, 19%, 1);
+  --caribbean-current-alpha: hsla(180, 89%, 26%, 0.6);
+  --glaucous: hsla(226, 69%, 63%, 1);
+  --glaucous-2: hsla(227, 38%, 63%, 1);
+  --azure-web: hsla(185, 79%, 95%, 1);
+  --body-bg: hsl(0, 0%, 96%);
+  --sidebar-title: hsl(0, 0%, 20%);
+  --sidebar-subtitle: hsl(0, 0%, 37%);
+  --sidebar-title-hover: hsl(0, 0%, 20%);
+  --top-artist-bg: hsl(0, 0%, 80%);
+  --account-bg: hsl(0, 0%, 95%);
+  --whithe: hsl(0, 0%, 0%);
+  --dark: hsl(0, 0%, 100%);
+  --light-dark: hsl(0, 0%, 88%);
+
+  --footer-box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* ============ Dark mode color =========== */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --header-btn-bg: hsl(0, 0%, 12%);
+    --space-cadet: hsla(254, 31%, 27%, 1);
+    --caribbean-current: hsl(0, 0%, 12%);
+    --caribbean-current-alpha: hsl(0, 0%, 0%);
+    --glaucous: hsla(226, 69%, 63%, 1);
+    --glaucous-2: hsla(227, 38%, 63%, 1);
+    --azure-web: hsla(185, 79%, 95%, 1);
+    --body-bg: hsl(0, 0%, 7%);
+    --body-color: rgb(179, 179, 179);
+    --sidebar-title: hsl(0, 0%, 92%);
+    --sidebar-subtitle: hsl(0, 0%, 63%);
+    --sidebar-title-hover: hsl(0, 0%, 80%);
+    --top-artist-bg: hsl(0, 0%, 20%);
+    --account-bg: hsl(0, 0%, 15%);
+    --white: hsl(0, 0%, 100%);
+    --dark: hsl(0, 0%, 0%);
+    --light-dark: hsl(0, 0%, 12%);
+
+    --footer-box-shadow: 0 -4px 15px hsla(0, 0%, 15%, 0.75);
+  }
+}
+
+/* ============ General Styles =========== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $lexend-font;
+  font-weight: 400;
+  background-color: var(--body-bg);
+}
+
+input,
+button {
+  font-family: $lexend-font;
+}

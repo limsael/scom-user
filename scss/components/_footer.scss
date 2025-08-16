@@ -1,0 +1,62 @@
+@use "../abstracts";
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5em 1.125rem;
+  box-shadow: var(--footer-box-shadow);
+  width: 100%;
+  height: abstracts.$footer-height;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+.player {
+  img {
+    border-radius: 0.5em;
+  }
+
+  &__info {
+    display: flex;
+    gap: 0.75rem;
+
+    &-title {
+      margin-block-start: 0.5rem;
+      font-size: 0.975rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 200px;
+      color: var(--sidebar-title);
+    }
+
+    &-artist {
+      color: var(--sidebar-subtitle);
+    }
+  }
+}
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  &__btn {
+    display: flex;
+    gap: 0.975rem;
+    color: var(--body-color);
+    cursor: pointer;
+  }
+}
+
+.others {
+  &__btn {
+    display: flex;
+    align-items: center;
+    gap: 0.975rem;
+    color: var(--body-color);
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,58 @@
+@use "../abstracts";
+
+.layout {
+  display: flex;
+  flex: 1 1 auto;
+  height: calc(100svh - (abstracts.$header-height + abstracts.$footer-height));
+  overflow: hidden;
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem 1.125rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.125rem;
+
+  .show,
+  .played,
+  .recommended {
+    &__title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-block-end: 0.5em;
+      color: var(--white);
+    }
+
+    &__lists {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-block-start: 0.975rem;
+    }
+
+    &__list {
+      &-logo {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+        border-radius: 0.5em;
+      }
+      &-title {
+        font-size: 0.975rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 200px;
+        color: var(--sidebar-title);
+        margin-block-start: 0.975rem;
+      }
+
+      &-subtitle {
+        font-size: 0.875rem;
+        color: var(--sidebar-subtitle);
+      }
+    }
+  }
+}

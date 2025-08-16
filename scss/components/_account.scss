@@ -1,0 +1,231 @@
+@use "../abstracts";
+
+.account {
+  &__main {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    flex: 1;
+    overflow-y: auto;
+
+    &-header {
+      background: linear-gradient(180deg, rgba(45, 45, 45, 1) 0%, rgba(55, 55, 55, 0.95) 100%);
+      position: relative;
+      border-top-left-radius: 0.975rem;
+      border-top-right-radius: 0.975rem;
+      display: flex;
+      align-items: center;
+      gap: 0.975rem;
+      block-size: 265px;
+      padding: 0.975rem;
+
+      &-btn {
+        background-color: var(--header-btn-bg);
+        width: 216px;
+        height: 216px;
+        border-radius: 108px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        span {
+          display: none;
+        }
+      }
+
+      &-user {
+        &-name {
+          font-size: 2.5rem;
+          margin-block-end: 0.75rem;
+          color: var(--sidebar-title);
+        }
+        &-stats {
+          color: var(--sidebar-title);
+        }
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23noise)' opacity='0.05'/%3E%3C/svg%3E");
+        pointer-events: none;
+        border-radius: inherit;
+      }
+    }
+
+    &-body {
+      padding: 1.75rem 0.975rem;
+      color: var(--sidebar-title);
+
+      &-edit-profile {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-inline-start: 0.975rem;
+        margin-block: 1.975rem 0.975rem;
+
+        svg {
+          width: 40px;
+          height: 40px;
+          fill: var(--sidebar-title);
+        }
+      }
+
+      &--top-artist {
+        &-title {
+          display: flex;
+          justify-content: space-between;
+          margin-block-end: 1.975rem;
+
+          h2 {
+            font-size: 1.75rem;
+            color: var(--sidebar-title);
+          }
+
+          p {
+            color: var(--sidebar-subtitle);
+          }
+        }
+
+        &-items {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+          gap: 0.75rem;
+        }
+
+        &-item {
+          display: flex;
+          flex-direction: column;
+          gap: 0.5em;
+          padding: 0.75rem;
+          transition: background-color 0.3s ease-in-out;
+          border-radius: 0.5em;
+
+          &:hover,
+          &:focus {
+            background-color: var(--top-artist-bg);
+            cursor: pointer;
+
+            i {
+              visibility: visible;
+              bottom: 10%;
+              right: -5%;
+            }
+          }
+
+          img {
+            border-radius: 9999px;
+          }
+          &-image {
+            position: relative;
+
+            i {
+              position: absolute;
+              bottom: -5%;
+              right: -5%;
+              font-size: 2.5rem;
+              visibility: hidden;
+              transition:
+                bottom 0.3s ease-in-out,
+                right 0.3s ease-in-out;
+            }
+          }
+
+          &-info {
+            h3 {
+              font-size: 1.125rem;
+              color: var(--sidebar-title);
+            }
+            p {
+              color: var(--sidebar-subtitle);
+            }
+          }
+        }
+      }
+
+      &--top-track {
+        &-title {
+          display: flex;
+          justify-content: space-between;
+          margin-block: 3.25rem 1.975rem;
+
+          h2 {
+            font-size: 1.75rem;
+            color: var(--sidebar-title);
+          }
+
+          p {
+            color: var(--sidebar-subtitle);
+          }
+        }
+
+        &-items {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 0.975rem;
+        }
+
+        &-item {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 0.975rem;
+
+          &-info {
+            display: flex;
+            align-items: center;
+            gap: 0.975rem;
+
+            img {
+              width: 50px;
+            }
+          }
+
+          &-details {
+            h3 {
+              font-size: 1rem;
+              color: var(--sidebar-title);
+            }
+
+            p {
+              font-size: 0.975rem;
+              color: var(--sidebar-subtitle);
+            }
+          }
+
+          &--album,
+          &--duration {
+            color: var(--sidebar-subtitle);
+            font-size: 0.975rem;
+          }
+
+          &--album {
+            position: relative;
+
+            &::after {
+              content: "";
+              position: absolute;
+              background-color: var(--sidebar-subtitle);
+              width: 0;
+              height: 2px;
+              bottom: 2px;
+              left: 0;
+              transition: width 0.3s ease-in-out;
+            }
+
+            &:hover::after,
+            &:focus::after {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}

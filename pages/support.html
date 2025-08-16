@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Frontend Mentor | Contact form</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/support.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logos">
+        <a href="../index.html">
+          <img
+            src="../assets/img/logo-ct.png"
+            alt="Logo"
+            class="logo"
+            width="32"
+            height="32"
+          />
+        </a>
+        <!-- <img src="icon.png" alt="Icon" class="icon" /> -->
+
+        <!-- Search field -->
+        <form class="search-field">
+          <input
+            type="search"
+            search="true"
+            aria-label="Search what you want to play"
+            placeholder="Search what you want to play"
+            spellcheck="false"
+            tabindex="0"
+          />
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </form>
+      </div>
+
+      <div class="profile">
+        <!-- <a href="#" title="Your Library" class="library-btn">
+          <i class="fa-solid fa-house"></i>
+        </a>
+
+        <a href="#" title="What's New" class="library-btn">
+          <i class="fa-regular fa-bell"></i>
+        </a> -->
+
+        <div class="profile-menu">
+          <button id="profile-btn" class="profile-btn">
+            <span class="profile-avatar">U</span>
+          </button>
+          <div id="profile-dropdown" class="profile-dropdown">
+            <a href="./account.html">
+              Profile
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+            <a href="./library.html" class="library-btn">
+              Your Library
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+            <a href="./billing.html">
+              Upgrade to Premium
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+            <a href="./support.html">
+              Support
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+            <!-- <a href="./download.html">
+              Download
+              <span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </span>
+            </a> -->
+
+            <a href="./settings.html"> Settings</a>
+            <hr />
+            <a href="#">Log out</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="success-state" id="success-state">
+      <div class="title">
+        <img src="./assets/images/icon-success-check.svg" alt="Icon success" />
+        <h2>Message Sent!</h2>
+      </div>
+      <p>Thanks for completing the form. We'll be in touch soon!</p>
+    </div>
+    <main>
+      <h1 class="support__title">Contact Us</h1>
+
+      <form action="" class="form" id="form">
+        <div class="form__username">
+          <div class="form__fname">
+            <label for="fname">
+              First Name <span class="required-field">*</span>
+            </label>
+            <input type="text" id="fname" name="fname" required />
+            <p class="form__error" id="error-fname">This field is required</p>
+          </div>
+
+          <div class="form__lname">
+            <label for="lname">
+              Last Name <span class="required-field">*</span>
+            </label>
+            <input type="text" id="lname" name="lname" required />
+
+            <p class="form__error" id="error-lname">This field is required</p>
+          </div>
+        </div>
+
+        <div class="form__email">
+          <label for="email">
+            Email <span class="required-field">*</span>
+          </label>
+          <input type="email" id="email" name="email" required />
+          <p class="form__error" id="error-invalid-email">
+            Please enter a valid email address
+          </p>
+          <p class="form__error" id="email-error">This field is required</p>
+        </div>
+
+        <div class="form__query">
+          <p class="form__query-title">
+            Query type <span class="required-field">*</span>
+          </p>
+
+          <div class="form__query-group">
+            <div class="form__query-radio">
+              <input
+                type="radio"
+                name="query-type"
+                id="general-query"
+                value="general"
+                required
+              />
+              <label for="general">General Enquiry</label>
+            </div>
+
+            <div class="form__query-radio">
+              <input
+                type="radio"
+                name="query-type"
+                id="support-query"
+                value="support"
+                required
+              />
+              <label for="support">Support Request</label>
+            </div>
+            <p class="form__error" id="error-query">
+              Please select a query type
+            </p>
+          </div>
+        </div>
+
+        <div class="form__message">
+          <label for="message">
+            Message <span class="required-field">*</span>
+          </label>
+          <textarea
+            id="message"
+            name="message"
+            required
+            class="form__message-text"
+          ></textarea>
+          <p class="form__error" id="error-msg">This field is required</p>
+        </div>
+
+        <div class="form__checkbox">
+          <div>
+            <input
+              type="checkbox"
+              id="privacy-policy"
+              name="privacy-policy"
+              required
+            />
+            <label for="privacy-policy">
+              I consent to being contacted by the team <span>*</span>
+            </label>
+          </div>
+          <p class="form__error" id="error-consent">
+            To submit this form, please consent to being contacted
+          </p>
+        </div>
+
+        <button type="submit" class="form__submit" id="submit">Submit</button>
+      </form>
+    </main>
+
+    <script src="../js/index.js"></script>
+    <script src="../js/index.min.js"></script>
+  </body>
+</html>
